@@ -1,0 +1,1 @@
+var json_Serf_Olcen_Cihazlar_6 = {"type":"FeatureCollection","name":"Serf_Olcen_Cihazlar_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
